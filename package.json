@@ -1,7 +1,15 @@
 {
+
   "name": "static-webapp-demo",
+
   "version": "1.0.0",
+
   "scripts": {
-    "build": "echo Build completed"
+
+    "build": "echo Build completed",
+
+    "start": "node server.js"
+
   }
+
 }
